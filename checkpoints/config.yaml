@@ -1,0 +1,27 @@
+num_more: 3
+num_tuples: 1000
+max_steps: 900000
+save_every_n_steps: 30000
+sample_num: 1024
+max_epochs: 101
+batch_size: 16
+num_workers: null
+dim_embed: 512
+gm:
+  eps: 0.0001
+  t_scale: 1000
+  trans_ratio: 0.7
+  num_g: 32
+opt:
+  lr: 0.001
+  weight_decay: 0
+dinov2_requires_grad: false
+dinov2_backbone_size: small
+image_size: 448
+black_bg: false
+dataset: null
+resume_from_checkpoint: null
+wandb: true
+wandb_project: cppf3
+wandb_entity: null
+wandb_name: null

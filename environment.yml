@@ -1,0 +1,30 @@
+name: unipose9d
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.5.*
+  - torchvision=0.20.*
+  - pytorch-cuda=12.1
+  - numpy
+  - scipy
+  - pyyaml
+  - huggingface_hub
+  - scikit-learn
+  - pip
+  - pip:
+      - opencv-python-headless
+      - pillow
+      - timm
+      - transformers
+      - gradio
+      - plotly
+      - matplotlib
+      - trimesh
+      - safetensors
+      - socksio
+      - fairscale
+      - requests
+      - git+https://github.com/facebookresearch/sam2.git

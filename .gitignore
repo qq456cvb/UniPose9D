@@ -1,0 +1,9 @@
+checkpoints/*.ckpt
+!checkpoints/last.ckpt
+checkpoints/*.pt
+checkpoints/*.pth
+__pycache__/
+*.pyc
+outputs/
+.cache/
+.atlas_key
