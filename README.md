@@ -1,6 +1,25 @@
-# UniPose9D
+<h1 align="center">UniPose9D</h1>
 
-**Universal Category-Agnostic Object Pose Estimation**
+<p align="center"><strong>Universal Category Agnostic Object Pose Estimation</strong></p>
+
+<p align="center">
+  <a href="https://qq456cvb.github.io/">Yang You</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://scholar.google.com/citations?user=LhYjApUAAAAJ&amp;hl=en">Yi Du</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/cole-harrison-ai/">Cole Harrison</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://geometry.stanford.edu/">Leonidas Guibas</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b" alt="arXiv coming soon">
+  <img src="https://img.shields.io/badge/Paper-Coming%20Soon-4c78a8" alt="Paper coming soon">
+  <img src="https://img.shields.io/badge/Dataset-Coming%20Soon-2e7d32" alt="Dataset coming soon">
+  <a href="https://huggingface.co/spaces/qq456cvb/UniPose9D">
+    <img src="https://img.shields.io/badge/Demo-Hugging%20Face-ffd21e" alt="Hugging Face demo">
+  </a>
+</p>
 
 UniPose9D is a category-agnostic foundation model for 9D object pose estimation.
 Given an RGB-D observation (or an RGB image paired with predicted depth) and an
