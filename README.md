@@ -141,3 +141,19 @@ UniPose9D builds on several open-source projects:
 
 Each is distributed under its own license; please consult the respective
 repositories before redistribution or commercial use.
+
+## Citation
+
+If you find UniPose9D useful in your research, please cite our paper:
+
+```bibtex
+@misc{you2026unipose9duniversalcategoryagnosticobject,
+      title={UniPose9D: Universal Category-Agnostic Object Pose Estimation},
+      author={Yang You and Yi Du and Cole Harrison and Leonidas Guibas},
+      year={2026},
+      eprint={2607.09985},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2607.09985},
+}
+```
