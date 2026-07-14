@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b" alt="arXiv coming soon">
-  <img src="https://img.shields.io/badge/Paper-Coming%20Soon-4c78a8" alt="Paper coming soon">
+  <a href="https://arxiv.org/abs/2607.09985"><img src="https://img.shields.io/badge/arXiv-2607.09985-b31b1b" alt="arXiv 2607.09985"></a>
+  <a href="https://arxiv.org/pdf/2607.09985"><img src="https://img.shields.io/badge/Paper-PDF-4c78a8" alt="Paper PDF"></a>
   <img src="https://img.shields.io/badge/Dataset-Coming%20Soon-2e7d32" alt="Dataset coming soon">
   <a href="https://huggingface.co/spaces/qq456cvb/UniPose9D">
     <img src="https://img.shields.io/badge/Demo-Hugging%20Face-ffd21e" alt="Hugging Face demo">
