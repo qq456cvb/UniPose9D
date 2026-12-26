@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/ICLR%202027-Accepted-1f6feb" alt="Accepted to ICLR 2027">
   <a href="https://arxiv.org/abs/2607.09985"><img src="https://img.shields.io/badge/arXiv-2607.09985-b31b1b" alt="arXiv 2607.09985"></a>
   <a href="https://arxiv.org/pdf/2607.09985"><img src="https://img.shields.io/badge/Paper-PDF-4c78a8" alt="Paper PDF"></a>
   <img src="https://img.shields.io/badge/Dataset-Coming%20Soon-2e7d32" alt="Dataset coming soon">
@@ -20,6 +21,8 @@
     <img src="https://img.shields.io/badge/Demo-Hugging%20Face-ffd21e" alt="Hugging Face demo">
   </a>
 </p>
+
+> **News:** UniPose9D has been accepted to ICLR 2027.
 
 UniPose9D is a category-agnostic foundation model for 9D object pose estimation.
 Given an RGB-D observation (or an RGB image paired with predicted depth) and an
